@@ -1,56 +1,42 @@
-import { HeroPhotoSlider } from "@/components/HeroPhotoSlider";
-import { Reveal } from "@/components/Reveal";
-import { headlineStats } from "@/lib/experience";
+import Image from "next/image";
 import { site } from "@/lib/site";
 
 export function IntroSection() {
   return (
-    <section className="mb-28 md:mb-36" aria-labelledby="intro-lead">
-      <div className="flex flex-col items-stretch gap-12 md:flex-row md:items-center md:gap-14 lg:gap-20">
-        <Reveal className="mx-auto md:mx-0">
-          <HeroPhotoSlider />
-        </Reveal>
-
-        <div className="min-w-0 flex-1">
-          <p className="text-base font-medium text-accent">{site.role}</p>
-          <h1
-            id="intro-lead"
-            className="mt-3 text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl"
+    <section className="mx-auto flex max-w-[1200px] flex-col gap-12 px-5 pb-20 pt-4 md:flex-row md:items-end md:gap-16 md:px-8 md:pb-24">
+      <div className="min-w-0 flex-1">
+        <p className="mb-5 text-xl font-medium text-accent">{site.role}</p>
+        <h1 className="font-display text-[clamp(2.6rem,6.1vw,4.9rem)] font-semibold leading-none tracking-[-0.03em] text-balance">
+          I fix operations that lose orders.
+        </h1>
+        <p className="mt-7 max-w-[32em] text-xl leading-normal text-muted">
+          Nine years across customer experience, logistics, and growth in Saudi Arabia and Egypt. Today
+          I lead about 200 people across six functions.
+        </p>
+        <div className="mt-9 flex flex-wrap gap-3.5">
+          <a
+            href="#work"
+            className="inline-flex min-h-13 items-center rounded-md bg-accent px-6 text-lg font-semibold text-white transition-colors hover:bg-foreground"
           >
-            {site.name}
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-foreground/90 md:text-xl md:leading-relaxed">
-            I run and build operations across customer experience, logistics, and growth in Saudi Arabia
-            and Egypt. I find what&apos;s broken, fix it, and scale what works.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href="#selected-work"
-              className="inline-flex items-center rounded-sm bg-foreground px-5 py-3 text-sm font-medium text-background transition-opacity hover:opacity-85"
-            >
-              See my work
-            </a>
-            <a
-              href="#contact"
-              className="inline-flex items-center rounded-sm border border-border bg-card-elevated px-5 py-3 text-sm font-medium text-foreground transition-colors hover:border-muted/50"
-            >
-              Get in touch
-            </a>
-          </div>
+            See the work
+          </a>
+          <a
+            href="#contact"
+            className="inline-flex min-h-13 items-center rounded-md border-[1.5px] border-foreground px-6 text-lg font-semibold transition-colors hover:border-accent hover:text-accent"
+          >
+            Get in touch
+          </a>
         </div>
       </div>
-
-      <dl className="mt-14 grid gap-4 sm:grid-cols-3">
-        {headlineStats.map((s) => (
-          <div
-            key={s.label}
-            className="flex flex-col-reverse justify-end rounded-sm border border-border bg-card p-6"
-          >
-            <dt className="mt-2 text-sm leading-relaxed text-muted">{s.label}</dt>
-            <dd className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">{s.value}</dd>
-          </div>
-        ))}
-      </dl>
+      <Image
+        src="/images/portrait.webp"
+        alt="Abdelsalam Muhammed smiling, in a denim shirt"
+        width={800}
+        height={1067}
+        priority
+        sizes="(min-width: 768px) 465px, 92vw"
+        className="aspect-[4/5] w-full rounded-lg object-cover object-[50%_20%] md:w-[41%] md:max-w-[465px]"
+      />
     </section>
   );
 }

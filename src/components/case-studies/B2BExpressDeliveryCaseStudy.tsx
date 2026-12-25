@@ -147,26 +147,25 @@ const metrics = [
 
 export function B2BExpressDeliveryCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
+    <main className="mx-auto max-w-[1200px] px-5 pb-20 pt-6 md:px-8 md:pt-8">
       <section className="border-b border-border pb-14 md:pb-18">
         <Reveal>
           <Link
-            href="/#selected-work"
-            className="inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground"
+            href="/#work"
+            className="inline-flex items-center gap-2 text-muted transition-colors hover:text-foreground text-base font-medium"
           >
             <span aria-hidden>←</span>
-            Back to Selected Work
+            All work
           </Link>
         </Reveal>
         <Reveal delayMs={80} className="mt-10">
-          <p className="mb-4 text-[12px] font-medium uppercase tracking-[0.2em] text-muted">Project</p>
-          <div className="mb-5 inline-flex rounded-full border border-accent/30 bg-accent-soft px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-accent">
+          <div className="mb-5 inline-flex rounded-md border border-accent/30 bg-accent-soft px-3 py-1.5 text-accent text-base font-medium">
             0 → 1 Launch
           </div>
-          <h1 className="max-w-5xl text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
+          <h1 className="max-w-5xl text-4xl leading-tight text-foreground md:text-5xl lg:text-6xl font-display font-semibold tracking-[-0.03em] text-balance">
             B2B Express Delivery — 1-Hour Service
           </h1>
-          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground/90 md:text-xl">
+          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground md:text-xl">
             Building a fast, on-demand delivery solution for vendors to serve their own customers
           </p>
         </Reveal>
@@ -176,9 +175,9 @@ export function B2BExpressDeliveryCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconOverview className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">Overview</h2>
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">Overview</h2>
           </div>
-          <p className="max-w-3xl text-lg leading-relaxed text-foreground/90 md:text-xl">
+          <p className="max-w-3xl text-lg leading-relaxed text-foreground md:text-xl">
             Built and launched a high-urgency logistics model to shift from marketplace fulfillment into a
             vendor-first B2B delivery engine with predictable 1-hour operations.
           </p>
@@ -188,24 +187,24 @@ export function B2BExpressDeliveryCaseStudy() {
       <section className="border-b border-border py-14 md:py-18">
         <div className="grid gap-6 md:grid-cols-2">
           <Reveal>
-            <div className="rounded-sm border border-border bg-card p-7">
+            <div className="rounded-lg border border-border bg-card p-7">
               <div className="mb-4 flex items-center gap-3">
                 <IconProblem className="h-5 w-5 text-foreground" />
-                <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">Problem</h2>
+                <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">Problem</h2>
               </div>
-              <p className="text-[15px] leading-relaxed text-foreground/90">
+              <p className="text-[17px] leading-relaxed text-foreground">
                 Vendors needed fast last-mile delivery without building their own fleet and dispatch
                 systems. Existing marketplaces were not optimized for strict B2B SLA execution.
               </p>
             </div>
           </Reveal>
           <Reveal delayMs={70}>
-            <div className="rounded-sm border border-border bg-card-elevated p-7">
+            <div className="rounded-lg border border-border bg-card-elevated p-7">
               <div className="mb-4 flex items-center gap-3">
                 <IconSolution className="h-5 w-5 text-foreground" />
-                <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">Solution</h2>
+                <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">Solution</h2>
               </div>
-              <p className="text-[15px] leading-relaxed text-foreground/90">
+              <p className="text-[17px] leading-relaxed text-foreground">
                 Built an on-demand fulfillment layer designed for vendor workflows, enabling 1-hour
                 dispatch cycles, SLA-first routing, and live operational visibility.
               </p>
@@ -216,7 +215,7 @@ export function B2BExpressDeliveryCaseStudy() {
 
       <section className="border-b border-border py-12 md:py-14">
         <Reveal>
-          <div className="rounded-sm border border-accent/20 bg-accent-soft px-6 py-6 md:px-8">
+          <div className="rounded-lg border border-accent/20 bg-accent-soft px-6 py-6 md:px-8">
             <p className="text-lg font-medium leading-relaxed tracking-tight text-foreground md:text-2xl">
               B2C Marketplace → <span className="text-accent">B2B Logistics Platform</span>
             </p>
@@ -228,7 +227,7 @@ export function B2BExpressDeliveryCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconBuild className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
               What I Built
             </h2>
           </div>
@@ -242,11 +241,11 @@ export function B2BExpressDeliveryCaseStudy() {
         <div className="grid gap-5 md:grid-cols-3">
           {whatIBuilt.map((item, index) => (
             <Reveal key={item.title} delayMs={index * 50}>
-              <div className="h-full rounded-sm border border-border bg-card p-6">
-                <h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-foreground">
+              <div className="h-full rounded-lg border border-border bg-card p-6">
+                <h3 className="mb-3 text-sm text-foreground text-xl font-semibold">
                   {item.title}
                 </h3>
-                <ul className="space-y-2 text-[15px] leading-relaxed text-foreground/90">
+                <ul className="space-y-2 text-[17px] leading-relaxed text-foreground">
                   {item.points.map((point) => (
                     <li key={point} className="flex items-start gap-2">
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-muted" />
@@ -272,14 +271,14 @@ export function B2BExpressDeliveryCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconImpact className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">Impact</h2>
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">Impact</h2>
           </div>
         </Reveal>
         <div className="grid gap-6 md:grid-cols-3">
           {metrics.map((metric, index) => (
             <Reveal key={metric.label} delayMs={index * 50}>
-              <div className="rounded-sm border border-border bg-card-elevated p-7">
-                <p className="text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+              <div className="rounded-lg border border-border bg-card-elevated p-7">
+                <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-accent md:text-5xl">
                   {metric.value}
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{metric.label}</p>
@@ -293,13 +292,13 @@ export function B2BExpressDeliveryCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconScreen className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
               Product Screens
             </h2>
           </div>
         </Reveal>
         <Reveal>
-          <figure className="overflow-hidden rounded-sm border border-border bg-card shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
+          <figure className="overflow-hidden rounded-lg border border-border bg-card">
             <div className="relative mx-auto aspect-[884/1210] w-full max-w-sm overflow-hidden bg-background">
               <Image
                 src="/images/b2b-express/request-form.webp"
@@ -317,10 +316,10 @@ export function B2BExpressDeliveryCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconOutcome className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">Outcome</h2>
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">Outcome</h2>
           </div>
-          <div className="rounded-sm border border-border bg-card-elevated px-7 py-8">
-            <p className="max-w-3xl text-lg leading-relaxed text-foreground/95 md:text-xl">
+          <div className="rounded-lg border border-border bg-card-elevated px-7 py-8">
+            <p className="max-w-3xl text-lg leading-relaxed text-foreground md:text-xl">
               The 1-hour service proved demand for enterprise-grade speed and validated a repeatable
               operations model that can scale beyond pilot geography while preserving SLA discipline.
             </p>

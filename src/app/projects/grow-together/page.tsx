@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ContactSection } from "@/components/ContactSection";
 import { SiteHeader } from "@/components/SiteHeader";
 import { GrowTogetherCaseStudy } from "@/components/case-studies/GrowTogetherCaseStudy";
 
@@ -13,6 +14,7 @@ export default function GrowTogetherPage() {
     <>
       <SiteHeader />
       <GrowTogetherCaseStudy />
+      <ContactSection />
     </>
   );
 }

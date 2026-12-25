@@ -1,32 +1,43 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-instrument-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-instrument-sans), ui-sans-serif, sans-serif;
 
-  --color-background: #09090b;
-  --color-foreground: #fafafa;
-  --color-muted: #a1a1aa;
-  --color-border: #27272a;
-  --color-card: #141416;
-  --color-card-elevated: #18181b;
-  --color-accent: #60a5fa;
-  --color-accent-soft: rgba(96, 165, 250, 0.12);
+  --color-background: #f2f5f9;
+  --color-foreground: #0c1a3d;
+  --color-muted: #33415f;
+  --color-border: #c3cddd;
+  --color-card: #ffffff;
+  --color-card-elevated: #ffffff;
+  --color-accent: #1836d6;
+  --color-accent-soft: #e3e8fb;
 }
 
 html {
   scroll-behavior: smooth;
-  color-scheme: dark;
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 body {
   background: var(--color-background);
   color: var(--color-foreground);
-  font-feature-settings: "kern" 1, "liga" 1;
   overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
 ::selection {
-  background: #fafafa;
-  color: #09090b;
+  background: var(--color-accent);
+  color: #ffffff;
 }

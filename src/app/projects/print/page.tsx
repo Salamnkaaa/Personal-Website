@@ -224,7 +224,7 @@ export default function PrintProjectsPage() {
           background: #fff;
           color: #111;
           padding: 32px;
-          font-family: var(--font-dm-sans), Arial, sans-serif;
+          font-family: var(--font-instrument-sans), Arial, sans-serif;
           line-height: 1.5;
         }
 
@@ -371,6 +371,16 @@ export default function PrintProjectsPage() {
           width: 100%;
           height: auto;
           object-fit: cover;
+        }
+
+        @media (max-width: 600px) {
+          .print-doc {
+            padding: 16px;
+          }
+          .impact-grid,
+          .image-grid {
+            grid-template-columns: 1fr;
+          }
         }
 
         @media (min-width: 900px) {

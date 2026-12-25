@@ -71,29 +71,26 @@ const steps = [
 
 export default function TalqaOperationsCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
+    <main className="mx-auto max-w-[1200px] px-5 pb-20 pt-6 md:px-8 md:pt-8">
       <section className="border-b border-border pb-12 md:pb-16">
         <Reveal>
           <Link
-            href="/#selected-work"
-            className="inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground"
+            href="/#work"
+            className="inline-flex items-center gap-2 text-muted transition-colors hover:text-foreground text-base font-medium"
           >
             <span aria-hidden>←</span>
-            Back to Selected Work
+            All work
           </Link>
         </Reveal>
         <Reveal delayMs={80} className="mt-10">
-          <p className="mb-4 text-[12px] font-medium uppercase tracking-[0.2em] text-accent">
-            Delivery Operations System (Talqa)
-          </p>
-          <h1 className="max-w-4xl text-4xl leading-tight tracking-tight text-foreground md:text-6xl md:leading-[1.05]">
+          <h1 className="max-w-4xl text-4xl leading-tight text-foreground md:text-6xl md:leading-[1.05] font-display font-semibold tracking-[-0.03em] text-balance">
             Delivery Operations Optimization - Saudi Arabia
           </h1>
           <p className="mt-7 max-w-3xl text-lg leading-relaxed text-muted md:text-xl">
             Transforming delivery operations into a structured, data-driven system
           </p>
-          <div className="mt-10 inline-flex rounded-sm border border-accent/35 bg-accent-soft px-6 py-3">
-            <p className="text-[12px] font-medium uppercase tracking-[0.16em] text-accent">
+          <div className="mt-10 inline-flex rounded-lg border border-accent/35 bg-accent-soft px-6 py-3">
+            <p className="text-accent text-base font-medium">
               Achieved 99% Fulfillment Rate
             </p>
           </div>
@@ -102,7 +99,7 @@ export default function TalqaOperationsCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-6 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-6 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Overview
           </h2>
           <div className="max-w-3xl space-y-4 text-base leading-relaxed text-muted md:text-lg">
@@ -124,20 +121,17 @@ export default function TalqaOperationsCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Process
           </h2>
         </Reveal>
         <div className="space-y-8">
           {steps.map((step, i) => (
               <Reveal key={step.number} delayMs={i * 40}>
-                <article className="rounded-sm border border-border bg-card-elevated p-6 md:p-8">
+                <article className="rounded-lg border border-border bg-card-elevated p-6 md:p-8">
                   <div className="mb-6 flex items-center justify-between border-b border-border pb-4">
-                    <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+                    <p className="text-muted text-base font-medium">
                       Step {step.number}
-                    </p>
-                    <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
-                      {step.number}/{String(steps.length).padStart(2, "0")}
                     </p>
                   </div>
 
@@ -145,7 +139,7 @@ export default function TalqaOperationsCaseStudy() {
                     {step.title}
                   </h3>
 
-                  <ul className="space-y-2 text-[15px] leading-relaxed text-muted md:text-base">
+                  <ul className="space-y-2 text-[17px] leading-relaxed text-muted md:text-base">
                     {step.points.map((point) => (
                       <li key={point} className="flex items-start gap-3">
                         <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-muted/70" />
@@ -160,7 +154,7 @@ export default function TalqaOperationsCaseStudy() {
                       alt="Riyadh districts regrouped into eight delivery zones"
                       width={1363}
                       height={690}
-                      className="mt-7 h-auto w-full rounded-sm border border-border"
+                      className="mt-7 h-auto w-full rounded-lg border border-border"
                     />
                   ) : null}
                 </article>
@@ -171,7 +165,7 @@ export default function TalqaOperationsCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-6 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-6 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Cost & Profitability Analysis
           </h2>
           <ul className="max-w-3xl space-y-3 text-base leading-relaxed text-muted md:text-lg">
@@ -185,7 +179,7 @@ export default function TalqaOperationsCaseStudy() {
 
       <section className="py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Results
           </h2>
         </Reveal>
@@ -198,7 +192,7 @@ export default function TalqaOperationsCaseStudy() {
             "Sustainable delivery cost model",
           ].map((result, i) => (
             <Reveal key={result} delayMs={i * 40}>
-              <div className="rounded-sm border border-border bg-card p-6 md:p-7">
+              <div className="rounded-lg border border-border bg-card p-6 md:p-7">
                 <p className="text-base leading-relaxed text-foreground md:text-lg">{result}</p>
               </div>
             </Reveal>

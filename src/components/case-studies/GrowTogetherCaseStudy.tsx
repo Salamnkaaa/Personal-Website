@@ -101,26 +101,23 @@ const metrics = [
 
 export function GrowTogetherCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
+    <main className="mx-auto max-w-[1200px] px-5 pb-20 pt-6 md:px-8 md:pt-8">
       {/* Hero */}
       <section className="border-b border-border pb-16 md:pb-20">
         <Reveal>
           <Link
-            href="/#selected-work"
-            className="inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground"
+            href="/#work"
+            className="inline-flex items-center gap-2 text-muted transition-colors hover:text-foreground text-base font-medium"
           >
             <span aria-hidden>←</span>
-            Back to Selected Work
+            All work
           </Link>
         </Reveal>
         <Reveal delayMs={80} className="mt-10">
-          <p className="mb-4 text-[12px] font-medium uppercase tracking-[0.2em] text-muted">
-            Case study
-          </p>
-          <h1 className="max-w-4xl text-4xl font-normal tracking-tight text-foreground md:text-5xl lg:text-6xl">
+          <h1 className="max-w-4xl text-4xl text-foreground md:text-5xl lg:text-6xl font-display font-semibold tracking-[-0.03em] text-balance">
             Grow Together (Nangah Sawa)
           </h1>
-          <p className="mt-4 text-lg font-medium text-foreground/85 md:text-xl">End-to-End Growth Execution</p>
+          <p className="mt-4 text-lg font-medium text-foreground md:text-xl">End-to-End Growth Execution</p>
           <p className="mt-8 max-w-3xl text-lg leading-relaxed text-muted md:text-xl md:leading-relaxed">
             A scalable growth initiative designed to revive business performance, align marketplace
             incentives, and drive sustainable order volume growth.
@@ -131,7 +128,7 @@ export function GrowTogetherCaseStudy() {
       {/* Problem */}
       <section className="border-b border-border py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             The Challenge
           </h2>
           <ul className="max-w-2xl space-y-4 text-lg leading-relaxed text-muted md:text-xl">
@@ -154,19 +151,19 @@ export function GrowTogetherCaseStudy() {
       {/* Strategy */}
       <section className="border-b border-border py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             The Strategy
           </h2>
         </Reveal>
         <div className="grid gap-6 md:grid-cols-3">
           {strategyCards.map((card, i) => (
             <Reveal key={card.title} delayMs={i * 60}>
-              <article className="flex h-full flex-col rounded-xl border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)] transition-colors duration-300 hover:border-muted/35">
+              <article className="flex h-full flex-col rounded-lg border border-border bg-card p-8 transition-colors duration-300 hover:border-muted/35">
                 <div className="mb-6 flex h-11 w-11 items-center justify-center rounded-lg border border-border bg-card-elevated text-muted">
                   <card.icon className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-medium tracking-tight text-foreground">{card.title}</h3>
-                <ul className="mt-4 space-y-2 text-[15px] leading-relaxed text-muted">
+                <ul className="mt-4 space-y-2 text-[17px] leading-relaxed text-muted">
                   {card.points.map((p) => (
                     <li key={p} className="flex gap-2">
                       <span className="text-muted">·</span>
@@ -183,7 +180,7 @@ export function GrowTogetherCaseStudy() {
       {/* Retention */}
       <section className="border-b border-border py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Retention Loop
           </h2>
         </Reveal>
@@ -191,8 +188,8 @@ export function GrowTogetherCaseStudy() {
           <div className="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] md:flex-nowrap md:justify-between md:gap-2 md:overflow-visible [&::-webkit-scrollbar]:hidden">
             {retentionSteps.map((step, idx) => (
               <Fragment key={step.ordinal}>
-                <div className="min-w-[min(220px,85vw)] shrink-0 snap-center rounded-xl border border-border bg-card-elevated px-5 py-6 text-center shadow-[0_1px_0_0_rgba(255,255,255,0.04)] md:min-w-0 md:flex-1">
-                  <span className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted">
+                <div className="min-w-[min(220px,85vw)] shrink-0 snap-center rounded-lg border border-border bg-card-elevated px-5 py-6 text-center md:min-w-0 md:flex-1">
+                  <span className="text-muted text-base font-medium">
                     {step.ordinal}
                   </span>
                   <p className="mt-3 text-sm font-medium leading-snug text-foreground md:text-base">
@@ -201,7 +198,7 @@ export function GrowTogetherCaseStudy() {
                 </div>
                 {idx < retentionSteps.length - 1 ? (
                   <div
-                    className="hidden shrink-0 items-center self-center text-muted/50 md:flex"
+                    className="hidden shrink-0 items-center self-center text-muted md:flex"
                     aria-hidden
                   >
                     <IconArrow className="h-5 w-5" />
@@ -219,7 +216,7 @@ export function GrowTogetherCaseStudy() {
       {/* Execution */}
       <section className="border-b border-border py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Execution
           </h2>
         </Reveal>
@@ -254,15 +251,15 @@ export function GrowTogetherCaseStudy() {
       {/* Results */}
       <section className="border-b border-border py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Results
           </h2>
         </Reveal>
         <div className="grid gap-8 sm:grid-cols-3">
           {metrics.map((m, i) => (
             <Reveal key={m.line2} delayMs={i * 50}>
-              <div className="rounded-xl border border-border bg-card px-6 py-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-                <p className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">
+              <div className="rounded-lg border border-border bg-card px-6 py-8">
+                <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-accent md:text-5xl">
                   {m.line1}
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{m.line2}</p>
@@ -275,7 +272,7 @@ export function GrowTogetherCaseStudy() {
       {/* Growth channels */}
       <section className="border-b border-border py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Growth Channels
           </h2>
           <ul className="mb-10 max-w-xl space-y-3 text-lg text-muted">
@@ -296,17 +293,17 @@ export function GrowTogetherCaseStudy() {
             Scaling validated success, not experimenting.
           </p>
         </Reveal>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
           {channelImages.map((img, i) => (
             <Reveal key={img.src} delayMs={i * 60}>
-              <figure className="group overflow-hidden rounded-xl border border-border bg-card">
-                <div className="relative aspect-[3/4] w-full overflow-hidden sm:aspect-[4/5]">
+              <figure className="group overflow-hidden rounded-lg border border-border bg-card">
+                <div className="relative aspect-[9/14] w-full overflow-hidden">
                   <Image
                     src={img.src}
                     alt={img.alt}
                     fill
                     className="object-cover transition duration-500 ease-out group-hover:scale-[1.02]"
-                    sizes="(min-width: 768px) 40vw, 100vw"
+                    sizes="(min-width: 1024px) 280px, 45vw"
                   />
                 </div>
               </figure>
@@ -318,7 +315,7 @@ export function GrowTogetherCaseStudy() {
       {/* Sustainability */}
       <section className="border-b border-border py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Sustainability
           </h2>
           <ul className="max-w-2xl space-y-4 text-lg leading-relaxed text-muted md:text-xl">
@@ -341,10 +338,10 @@ export function GrowTogetherCaseStudy() {
       {/* Role */}
       <section className="py-16 md:py-20">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             My Role
           </h2>
-          <blockquote className="max-w-3xl text-xl font-normal leading-relaxed text-foreground/90 md:text-2xl md:leading-relaxed">
+          <blockquote className="max-w-3xl text-xl font-normal leading-relaxed text-foreground md:text-2xl md:leading-relaxed">
             I led this initiative end-to-end, from concept and business model design to execution,
             team structuring, and scaling.
           </blockquote>

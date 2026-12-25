@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ContactSection } from "@/components/ContactSection";
 import { SiteHeader } from "@/components/SiteHeader";
 import TalqaOperationsCaseStudy from "@/components/case-studies/TalqaOperationsCaseStudy";
 
@@ -13,6 +14,7 @@ export default function TalqaOperationsPage() {
     <>
       <SiteHeader />
       <TalqaOperationsCaseStudy />
+      <ContactSection />
     </>
   );
 }

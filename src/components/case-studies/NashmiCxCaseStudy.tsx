@@ -106,8 +106,8 @@ const rightExecution = [
 
 function QuoteBlock({ quote }: { quote: string }) {
   return (
-    <div className="rounded-sm border border-[#8f7cff]/30 bg-[#8f7cff]/10 px-6 py-5 md:px-8">
-      <p className="text-sm italic leading-relaxed text-[#c8beff] md:text-base">“{quote}”</p>
+    <div className="rounded-lg border border-accent/20 bg-accent-soft px-6 py-5 md:px-8">
+      <p className="text-sm italic leading-relaxed text-foreground md:text-base">“{quote}”</p>
     </div>
   );
 }
@@ -127,12 +127,12 @@ function VisualSnippet({
 }) {
   return (
     <figure
-      className={`overflow-hidden rounded-sm border border-border bg-card shadow-[0_1px_0_0_rgba(255,255,255,0.04)] ${className}`}
+      className={`overflow-hidden rounded-lg border border-border bg-card ${className}`}
     >
       <div className="relative h-full w-full">
         <Image src={src} alt={alt} fill className={`object-cover ${imageClassName}`} sizes="100vw" />
       </div>
-      <figcaption className="border-t border-border px-4 py-2 text-[11px] uppercase tracking-[0.16em] text-muted">
+      <figcaption className="border-t border-border px-4 py-2 text-muted text-base font-medium">
         {caption}
       </figcaption>
     </figure>
@@ -141,23 +141,22 @@ function VisualSnippet({
 
 export function NashmiCxCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
+    <main className="mx-auto max-w-[1200px] px-5 pb-20 pt-6 md:px-8 md:pt-8">
       <section className="border-b border-border pb-14 md:pb-18">
         <Reveal>
           <Link
-            href="/#selected-work"
-            className="inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground"
+            href="/#work"
+            className="inline-flex items-center gap-2 text-muted transition-colors hover:text-foreground text-base font-medium"
           >
             <span aria-hidden>←</span>
-            Back to Selected Work
+            All work
           </Link>
         </Reveal>
         <Reveal delayMs={70} className="mt-10">
-          <p className="mb-4 text-[12px] font-medium uppercase tracking-[0.2em] text-muted">Case study</p>
-          <h1 className="max-w-4xl text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
+          <h1 className="max-w-4xl text-4xl leading-tight text-foreground md:text-5xl lg:text-6xl font-display font-semibold tracking-[-0.03em] text-balance">
             Nashmi CX
           </h1>
-          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground/90 md:text-xl">
+          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground md:text-xl">
             Building a BPO Arm from Zero
           </p>
           <p className="mt-3 text-base text-muted md:text-lg">
@@ -184,15 +183,15 @@ export function NashmiCxCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             The Opportunity
           </h2>
         </Reveal>
         <div className="grid gap-5 md:grid-cols-3">
           {opportunityPoints.map((point, index) => (
             <Reveal key={point} delayMs={index * 50}>
-              <div className="rounded-sm border border-border bg-card p-7 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-                <p className="text-[17px] leading-relaxed text-foreground/90">{point}</p>
+              <div className="rounded-lg border border-border bg-card p-7">
+                <p className="text-[17px] leading-relaxed text-foreground">{point}</p>
               </div>
             </Reveal>
           ))}
@@ -201,19 +200,19 @@ export function NashmiCxCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             The Solution
           </h2>
         </Reveal>
         <div className="grid gap-6 sm:grid-cols-2">
           {serviceCards.map((service, index) => (
             <Reveal key={service.title} delayMs={index * 55}>
-              <article className="h-full rounded-sm border border-border bg-card-elevated p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)] transition-colors hover:border-muted/40">
-                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-sm border border-border bg-background/80 text-foreground">
+              <article className="h-full rounded-lg border border-border bg-card-elevated p-8 transition-colors hover:border-muted/40">
+                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-background/80 text-foreground">
                   <service.icon className="h-5 w-5" />
                 </div>
                 <h3 className="text-xl font-medium tracking-tight text-foreground">{service.title}</h3>
-                <p className="mt-4 text-[15px] leading-relaxed text-muted">{service.body}</p>
+                <p className="mt-4 text-[17px] leading-relaxed text-muted">{service.body}</p>
               </article>
             </Reveal>
           ))}
@@ -234,21 +233,21 @@ export function NashmiCxCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Go-To-Market
           </h2>
         </Reveal>
         <div className="grid gap-5 md:grid-cols-3">
           {goToMarket.map((item, index) => (
             <Reveal key={item} delayMs={index * 45}>
-              <div className="rounded-sm border border-border bg-card p-7">
-                <p className="text-base leading-relaxed text-foreground/90">{item}</p>
+              <div className="rounded-lg border border-border bg-card p-7">
+                <p className="text-base leading-relaxed text-foreground">{item}</p>
               </div>
             </Reveal>
           ))}
         </div>
         <Reveal delayMs={100} className="mt-10">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#b5a8ff]">
+          <p className="text-accent text-base font-medium">
             Built for Scale. Trained for Impact.
           </p>
         </Reveal>
@@ -256,17 +255,17 @@ export function NashmiCxCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Execution
           </h2>
         </Reveal>
         <div className="grid gap-7 md:grid-cols-2">
           <Reveal>
-            <div className="rounded-sm border border-border bg-card p-8">
-              <p className="mb-5 text-[12px] font-semibold uppercase tracking-[0.18em] text-muted">
+            <div className="rounded-lg border border-border bg-card p-8">
+              <p className="mb-5 text-muted text-base font-medium">
                 Operational setup
               </p>
-              <ul className="space-y-3 text-base leading-relaxed text-foreground/90">
+              <ul className="space-y-3 text-base leading-relaxed text-foreground">
                 {leftExecution.map((item) => (
                   <li key={item} className="flex gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-muted" />
@@ -277,11 +276,11 @@ export function NashmiCxCaseStudy() {
             </div>
           </Reveal>
           <Reveal delayMs={70}>
-            <div className="rounded-sm border border-border bg-card-elevated p-8">
-              <p className="mb-5 text-[12px] font-semibold uppercase tracking-[0.18em] text-muted">
+            <div className="rounded-lg border border-border bg-card-elevated p-8">
+              <p className="mb-5 text-muted text-base font-medium">
                 Early traction
               </p>
-              <ul className="space-y-3 text-base leading-relaxed text-foreground/90">
+              <ul className="space-y-3 text-base leading-relaxed text-foreground">
                 {rightExecution.map((item) => (
                   <li key={item} className="flex gap-3">
                     <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-muted" />
@@ -308,26 +307,26 @@ export function NashmiCxCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Impact
           </h2>
         </Reveal>
         <div className="grid gap-7 md:grid-cols-3">
           <Reveal>
-            <div className="rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-              <p className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">Month 1</p>
+            <div className="rounded-lg border border-border bg-card p-8">
+              <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-accent md:text-5xl">Month 1</p>
               <p className="mt-2 text-sm text-muted">Revenue generated from launch month</p>
             </div>
           </Reveal>
           <Reveal delayMs={60}>
-            <div className="rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-              <p className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">Break-even</p>
+            <div className="rounded-lg border border-border bg-card p-8">
+              <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-accent md:text-5xl">Break-even</p>
               <p className="mt-2 text-sm text-muted">Achieved immediately through live partnerships</p>
             </div>
           </Reveal>
           <Reveal delayMs={120}>
-            <div className="rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-              <p className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">7</p>
+            <div className="rounded-lg border border-border bg-card p-8">
+              <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-accent md:text-5xl">7</p>
               <p className="mt-2 text-sm text-muted">Partnerships signed in the first month</p>
             </div>
           </Reveal>
@@ -336,8 +335,8 @@ export function NashmiCxCaseStudy() {
 
       <section className="py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">My Role</h2>
-          <blockquote className="max-w-3xl text-xl font-normal leading-relaxed text-foreground/90 md:text-2xl md:leading-relaxed">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">My Role</h2>
+          <blockquote className="max-w-3xl text-xl font-normal leading-relaxed text-foreground md:text-2xl md:leading-relaxed">
             I founded and led Nashmi CX end-to-end, from identifying the opportunity to building
             partnerships, structuring teams, and driving execution.
           </blockquote>

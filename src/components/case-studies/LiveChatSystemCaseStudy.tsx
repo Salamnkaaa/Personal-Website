@@ -196,25 +196,22 @@ const migrationSteps = [
 
 export function LiveChatSystemCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
+    <main className="mx-auto max-w-[1200px] px-5 pb-20 pt-6 md:px-8 md:pt-8">
       <section className="border-b border-border pb-14 md:pb-18">
         <Reveal>
           <Link
-            href="/#selected-work"
-            className="inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground"
+            href="/#work"
+            className="inline-flex items-center gap-2 text-muted transition-colors hover:text-foreground text-base font-medium"
           >
             <span aria-hidden>←</span>
-            Back to Selected Work
+            All work
           </Link>
         </Reveal>
         <Reveal delayMs={80} className="mt-10">
-          <p className="mb-4 text-[12px] font-medium uppercase tracking-[0.2em] text-accent">
-            Case study
-          </p>
-          <h1 className="max-w-4xl text-4xl font-normal leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
+          <h1 className="max-w-4xl text-4xl leading-tight text-foreground md:text-5xl lg:text-6xl font-display font-semibold tracking-[-0.03em] text-balance">
             In-House Live Chat System
           </h1>
-          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground/90 md:text-xl">
+          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground md:text-xl">
             Replacing Intercom with a Scalable Internal Solution
           </p>
           <p className="mt-3 text-base text-muted md:text-lg">
@@ -226,9 +223,9 @@ export function LiveChatSystemCaseStudy() {
           </p>
         </Reveal>
         <Reveal delayMs={120} className="mt-12">
-          <figure className="overflow-hidden rounded-sm border border-border bg-card shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
+          <figure className="overflow-hidden rounded-lg border border-border bg-card">
             <LiveChatMockup />
-            <figcaption className="border-t border-border px-4 py-3 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
+            <figcaption className="border-t border-border px-4 py-3 text-muted text-base font-medium">
               Illustrative layout with sample data
             </figcaption>
           </figure>
@@ -237,7 +234,7 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             The Challenge
           </h2>
         </Reveal>
@@ -259,11 +256,11 @@ export function LiveChatSystemCaseStudy() {
             </ul>
           </Reveal>
           <Reveal delayMs={80}>
-            <div className="rounded-sm border border-accent/25 bg-accent-soft p-8 md:p-10">
-              <p className="mb-6 text-[11px] font-medium uppercase tracking-[0.2em] text-accent">
+            <div className="rounded-lg border border-accent/25 bg-accent-soft p-8 md:p-10">
+              <p className="mb-6 text-accent text-base font-medium">
                 Constraints
               </p>
-              <ul className="space-y-4 text-base leading-relaxed text-foreground/90 md:text-lg">
+              <ul className="space-y-4 text-base leading-relaxed text-foreground md:text-lg">
                 <li className="flex gap-3">
                   <span className="text-accent" aria-hidden>
                     ·
@@ -290,22 +287,22 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Objectives
           </h2>
         </Reveal>
         <div className="grid gap-6 md:grid-cols-3">
           {objectives.map((card, i) => (
             <Reveal key={card.title} delayMs={i * 50}>
-              <article className="flex h-full flex-col rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)] transition-colors hover:border-muted/35">
-                <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-sm border border-border bg-card-elevated text-foreground">
+              <article className="flex h-full flex-col rounded-lg border border-border bg-card p-8 transition-colors hover:border-muted/35">
+                <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card-elevated text-foreground">
                   <card.icon className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-medium tracking-tight text-foreground">{card.title}</h3>
-                <ul className="mt-4 space-y-2 text-[15px] leading-relaxed text-muted">
+                <ul className="mt-4 space-y-2 text-[17px] leading-relaxed text-muted">
                   {card.points.map((p) => (
                     <li key={p} className="flex gap-2">
-                      <span className="text-muted/60">·</span>
+                      <span className="text-muted">·</span>
                       <span>{p}</span>
                     </li>
                   ))}
@@ -318,22 +315,22 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Core System Design
           </h2>
         </Reveal>
         <div className="grid gap-6 sm:grid-cols-2">
           {systemCards.map((card, i) => (
             <Reveal key={card.title} delayMs={i * 45}>
-              <article className="flex h-full flex-col rounded-sm border border-border bg-card-elevated p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)] transition-colors hover:border-muted/35">
-                <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-sm border border-border bg-background/80 text-foreground">
+              <article className="flex h-full flex-col rounded-lg border border-border bg-card-elevated p-8 transition-colors hover:border-muted/35">
+                <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-background/80 text-foreground">
                   <card.icon className="h-5 w-5" />
                 </div>
                 <h3 className="text-lg font-medium tracking-tight text-foreground">{card.title}</h3>
-                <ul className="mt-4 space-y-2 text-[15px] leading-relaxed text-muted">
+                <ul className="mt-4 space-y-2 text-[17px] leading-relaxed text-muted">
                   {card.points.map((p) => (
                     <li key={p} className="flex gap-2">
-                      <span className="text-muted/60">·</span>
+                      <span className="text-muted">·</span>
                       <span>{p}</span>
                     </li>
                   ))}
@@ -346,14 +343,14 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Performance Tracking
           </h2>
         </Reveal>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {metrics.map((m, i) => (
             <Reveal key={m.label} delayMs={i * 40}>
-              <div className="rounded-sm border border-border bg-card px-6 py-8 text-center shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
+              <div className="rounded-lg border border-border bg-card px-6 py-8 text-center">
                 <p className="text-2xl font-medium tracking-tight text-foreground md:text-3xl">{m.label}</p>
                 <p className="mt-2 text-sm text-muted">{m.sub}</p>
               </div>
@@ -369,7 +366,7 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Key Challenges
           </h2>
         </Reveal>
@@ -387,7 +384,7 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Migration Strategy
           </h2>
         </Reveal>
@@ -412,19 +409,19 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="border-b border-border py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-10 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-10 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             Impact
           </h2>
         </Reveal>
         <div className="grid gap-8 md:grid-cols-3">
           <Reveal>
-            <div className="rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-              <p className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">~1M SAR</p>
+            <div className="rounded-lg border border-border bg-card p-8">
+              <p className="font-display text-4xl font-semibold tracking-[-0.03em] text-accent md:text-5xl">~1M SAR</p>
               <p className="mt-2 text-sm leading-relaxed text-muted">monthly cost eliminated</p>
             </div>
           </Reveal>
           <Reveal delayMs={60}>
-            <div className="rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
+            <div className="rounded-lg border border-border bg-card p-8">
               <p className="text-2xl font-medium leading-snug tracking-tight text-foreground md:text-3xl">
                 Full control
               </p>
@@ -432,7 +429,7 @@ export function LiveChatSystemCaseStudy() {
             </div>
           </Reveal>
           <Reveal delayMs={120}>
-            <div className="rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
+            <div className="rounded-lg border border-border bg-card p-8">
               <p className="text-2xl font-medium leading-snug tracking-tight text-foreground md:text-3xl">
                 Efficiency & scale
               </p>
@@ -444,10 +441,10 @@ export function LiveChatSystemCaseStudy() {
 
       <section className="py-14 md:py-18">
         <Reveal>
-          <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
+          <h2 className="mb-8 font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
             My Role
           </h2>
-          <blockquote className="max-w-3xl text-xl font-normal leading-relaxed text-foreground/90 md:text-2xl md:leading-relaxed">
+          <blockquote className="max-w-3xl text-xl font-normal leading-relaxed text-foreground md:text-2xl md:leading-relaxed">
             Led the initiative alongside the tech team, defining product requirements, operational
             workflows, routing logic, and execution strategy.
           </blockquote>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ContactSection } from "@/components/ContactSection";
 import { SiteHeader } from "@/components/SiteHeader";
 import { BikePoweredCarWashMvpCaseStudy } from "@/components/case-studies/BikePoweredCarWashMvpCaseStudy";
 
@@ -13,6 +14,7 @@ export default function BikePoweredCarWashMvpPage() {
     <>
       <SiteHeader />
       <BikePoweredCarWashMvpCaseStudy />
+      <ContactSection />
     </>
   );
 }

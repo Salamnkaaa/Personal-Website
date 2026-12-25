@@ -14,7 +14,7 @@ export function LiveChatMockup() {
           {queue.map((c) => (
             <div
               key={c.name}
-              className={`rounded-sm border p-3 ${c.on ? "border-accent/50 bg-accent-soft" : "border-border"}`}
+              className={`rounded-lg border p-3 ${c.on ? "border-accent/50 bg-accent-soft" : "border-border"}`}
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="font-medium text-foreground">{c.name}</span>
@@ -27,21 +27,21 @@ export function LiveChatMockup() {
       </div>
       <div className="flex flex-col justify-between gap-8 p-5">
         <div className="space-y-3">
-          <p className="w-fit max-w-[80%] rounded-sm bg-border px-3 py-2 text-foreground">
+          <p className="w-fit max-w-[80%] rounded-lg bg-background px-3 py-2 text-foreground">
             My order has not arrived yet.
           </p>
-          <p className="ml-auto w-fit max-w-[80%] rounded-sm bg-accent px-3 py-2 text-background">
+          <p className="ml-auto w-fit max-w-[80%] rounded-lg bg-accent px-3 py-2 text-white">
             Let me check with the courier now.
           </p>
         </div>
         <div className="flex flex-wrap gap-2 text-xs text-muted">
-          <span className="rounded-sm border border-border px-2 py-1">Quick reply: delay</span>
-          <span className="rounded-sm border border-border px-2 py-1">Quick reply: refund</span>
+          <span className="rounded-lg border border-border px-2 py-1">Quick reply: delay</span>
+          <span className="rounded-lg border border-border px-2 py-1">Quick reply: refund</span>
         </div>
       </div>
       <div className="border-t border-border p-5 md:border-l md:border-t-0">
         <p className="mb-4 text-xs text-muted">Order details</p>
-        <ul className="space-y-2 text-foreground/90">
+        <ul className="space-y-2 text-foreground">
           <li>Status: on the way</li>
           <li>Priority: high</li>
           <li>Routed by: workload</li>

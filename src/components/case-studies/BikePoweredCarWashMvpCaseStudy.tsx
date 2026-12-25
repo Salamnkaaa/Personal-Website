@@ -152,7 +152,7 @@ function GalleryCard({
 }) {
   return (
     <div
-      className={`group overflow-hidden rounded-sm border border-border bg-card shadow-[0_1px_0_0_rgba(255,255,255,0.04)] transition-all duration-300 hover:-translate-y-0.5 hover:border-muted/45 hover:shadow-[0_20px_45px_-18px_rgba(0,0,0,0.7)] ${className}`}
+      className={`group overflow-hidden rounded-lg border border-border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-muted/45 ${className}`}
     >
       <div className="relative w-full overflow-hidden">
         <Image
@@ -164,36 +164,31 @@ function GalleryCard({
           sizes="(min-width: 1024px) 50vw, 100vw"
         />
       </div>
-      <div className="flex items-center justify-between border-t border-border px-4 py-2.5 text-[11px] uppercase tracking-[0.16em]">
-        <span className="text-muted">{label}</span>
-        <span className="text-muted">screen</span>
-      </div>
     </div>
   );
 }
 
 export function BikePoweredCarWashMvpCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
+    <main className="mx-auto max-w-[1200px] px-5 pb-20 pt-6 md:px-8 md:pt-8">
       <section className="border-b border-border pb-14 md:pb-18">
         <Reveal>
           <Link
-            href="/#selected-work"
-            className="inline-flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.14em] text-muted transition-colors hover:text-foreground"
+            href="/#work"
+            className="inline-flex items-center gap-2 text-muted transition-colors hover:text-foreground text-base font-medium"
           >
             <span aria-hidden>←</span>
-            Back to Selected Work
+            All work
           </Link>
         </Reveal>
         <Reveal delayMs={70} className="mt-10">
-          <p className="mb-4 text-[12px] font-medium uppercase tracking-[0.2em] text-muted">Project</p>
-          <div className="mb-5 inline-flex items-center rounded-full border border-accent/30 bg-accent-soft px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-accent">
+          <div className="mb-5 inline-flex items-center rounded-md border border-accent/30 bg-accent-soft px-3 py-1.5 text-accent text-base font-medium">
             Logistics Innovation
           </div>
-          <h1 className="max-w-5xl text-4xl font-medium leading-tight tracking-tight text-foreground md:text-5xl lg:text-6xl">
+          <h1 className="max-w-5xl text-4xl leading-tight text-foreground md:text-5xl lg:text-6xl font-display font-semibold tracking-[-0.03em] text-balance">
             Bike-Powered Car Wash — MVP Build
           </h1>
-          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground/90 md:text-xl">
+          <p className="mt-5 max-w-3xl text-lg font-medium text-foreground md:text-xl">
             Reimagining car wash logistics using bike-based micro-operations
           </p>
         </Reveal>
@@ -203,14 +198,14 @@ export function BikePoweredCarWashMvpCaseStudy() {
         <div className="grid gap-5 md:grid-cols-3">
           {sections.map((section, index) => (
             <Reveal key={section.title} delayMs={index * 50}>
-              <article className="h-full rounded-sm border border-border bg-card p-7 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-                <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-sm border border-border bg-card-elevated text-foreground">
+              <article className="h-full rounded-lg border border-border bg-card p-7">
+                <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-card-elevated text-foreground">
                   <section.icon className="h-4.5 w-4.5" />
                 </div>
-                <h2 className="text-[12px] font-semibold uppercase tracking-[0.15em] text-muted">
+                <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
                   {section.title}
                 </h2>
-                <p className="mt-4 text-[15px] leading-relaxed text-foreground/90">{section.text}</p>
+                <p className="mt-4 text-[17px] leading-relaxed text-foreground">{section.text}</p>
               </article>
             </Reveal>
           ))}
@@ -219,7 +214,7 @@ export function BikePoweredCarWashMvpCaseStudy() {
 
       <section className="border-b border-border py-12 md:py-14">
         <Reveal>
-          <div className="rounded-sm border border-accent/20 bg-accent-soft px-6 py-6 md:px-8">
+          <div className="rounded-lg border border-accent/20 bg-accent-soft px-6 py-6 md:px-8">
             <p className="text-lg font-medium leading-relaxed tracking-tight text-foreground md:text-2xl">
               From heavy operations → to lightweight <span className="text-accent">bike-powered</span>{" "}
               logistics
@@ -232,7 +227,7 @@ export function BikePoweredCarWashMvpCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconBuild className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
               What I Built
             </h2>
           </div>
@@ -240,8 +235,8 @@ export function BikePoweredCarWashMvpCaseStudy() {
         <div className="grid gap-5 md:grid-cols-3">
           {builtItems.map((item, index) => (
             <Reveal key={item} delayMs={index * 45}>
-              <div className="h-full rounded-sm border border-border bg-card-elevated p-6">
-                <p className="text-[15px] leading-relaxed text-foreground/90">
+              <div className="h-full rounded-lg border border-border bg-card-elevated p-6">
+                <p className="text-[17px] leading-relaxed text-foreground">
                   {item
                     .replace("bike-powered", "__BIKE__")
                     .replace("unit economics", "__UNIT__")
@@ -264,14 +259,14 @@ export function BikePoweredCarWashMvpCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconScreens className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
               Product Screens
             </h2>
           </div>
         </Reveal>
 
         <Reveal>
-          <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted">User App</p>
+          <p className="mb-4 text-muted text-base font-medium">User App</p>
         </Reveal>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {appScreens.map((image, index) => (
@@ -282,7 +277,7 @@ export function BikePoweredCarWashMvpCaseStudy() {
         </div>
 
         <Reveal className="mt-12">
-          <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-muted">
+          <p className="mb-4 text-muted text-base font-medium">
             Admin Dashboard
           </p>
         </Reveal>
@@ -299,7 +294,7 @@ export function BikePoweredCarWashMvpCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconLearnings className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">
               Key Learnings
             </h2>
           </div>
@@ -307,8 +302,8 @@ export function BikePoweredCarWashMvpCaseStudy() {
         <div className="grid gap-5 md:grid-cols-3">
           {learnings.map((item, index) => (
             <Reveal key={item} delayMs={index * 45}>
-              <div className="h-full rounded-sm border border-border bg-card p-6">
-                <p className="text-[15px] leading-relaxed text-foreground/90">{item}</p>
+              <div className="h-full rounded-lg border border-border bg-card p-6">
+                <p className="text-[17px] leading-relaxed text-foreground">{item}</p>
               </div>
             </Reveal>
           ))}
@@ -319,10 +314,10 @@ export function BikePoweredCarWashMvpCaseStudy() {
         <Reveal>
           <div className="mb-8 flex items-center gap-3">
             <IconOutcome className="h-5 w-5 text-foreground" />
-            <h2 className="text-[13px] font-semibold uppercase tracking-[0.2em] text-muted">Outcome</h2>
+            <h2 className="font-display text-2xl font-semibold tracking-[-0.02em] text-foreground md:text-3xl">Outcome</h2>
           </div>
-          <div className="rounded-sm border border-border bg-card-elevated px-7 py-8">
-            <p className="max-w-3xl text-lg leading-relaxed text-foreground/95 md:text-xl">
+          <div className="rounded-lg border border-border bg-card-elevated px-7 py-8">
+            <p className="max-w-3xl text-lg leading-relaxed text-foreground md:text-xl">
               The MVP demonstrated a practical path to <span className="font-semibold text-accent">on-demand</span>{" "}
               service with lower operational weight, stronger execution visibility, and a scalable direction
               for healthier <span className="font-semibold text-accent">unit economics</span>.
