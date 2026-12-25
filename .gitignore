@@ -12,11 +12,14 @@
 /coverage
 
 # next.js
-/.next/
+/.next*/
 /out/
 
 # production
 /build
+
+# local python tools
+/.python-packages/
 
 # misc
 .DS_Store
