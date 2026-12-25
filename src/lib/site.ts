@@ -1,5 +1,7 @@
 export const site = {
   name: "Abdelsalam Muhammed",
-  email: "mailto:hello@example.com",
-  linkedin: "https://www.linkedin.com/in/",
+  url: "https://abdelsalam.info",
+  role: "Deputy COO at Mismar",
+  description:
+    "Abdelsalam Muhammed, Deputy COO at Mismar. Operations, customer experience, logistics, and growth across Saudi Arabia and Egypt.",
 } as const;

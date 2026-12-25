@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Sans, Instrument_Serif, Inter } from "next/font/google";
+import { DM_Sans } from "next/font/google";
+import { site } from "@/lib/site";
 import "./globals.css";
 
 const dmSans = DM_Sans({
@@ -8,23 +9,15 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-display",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
-  title: "Abdelsalam Muhammed — Systems & Operations",
-  description:
-    "Systems builder and business operator. Operations, logistics, growth, and internal tools.",
+  metadataBase: new URL(site.url),
+  title: {
+    default: `${site.name} — ${site.role}`,
+    template: `%s — ${site.name}`,
+  },
+  description: site.description,
+  openGraph: { type: "website", siteName: site.name, locale: "en_US" },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {
@@ -39,7 +32,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${dmSans.variable} ${instrumentSerif.variable} ${inter.variable} dark`}
+      className={`${dmSans.variable} dark`}
     >
       <body className="font-sans text-foreground antialiased">{children}</body>
     </html>

@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Reveal } from "@/components/Reveal";
+import { LiveChatMockup } from "./LiveChatMockup";
 
 function IconCost({ className }: { className?: string }) {
   return (
@@ -227,18 +227,9 @@ export function LiveChatSystemCaseStudy() {
         </Reveal>
         <Reveal delayMs={120} className="mt-12">
           <figure className="overflow-hidden rounded-sm border border-border bg-card shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-            <div className="relative aspect-[16/10] w-full bg-card-elevated">
-              <Image
-                src="/images/live-chat/hero-dashboard.png"
-                alt="Agent dashboard — unified inbox, routing filters, and chat queue"
-                fill
-                className="object-cover object-top"
-                sizes="(min-width: 1024px) 896px, 100vw"
-                priority
-              />
-            </div>
+            <LiveChatMockup />
             <figcaption className="border-t border-border px-4 py-3 text-[11px] font-medium uppercase tracking-[0.18em] text-muted">
-              Agent dashboard — classification, routing, and inbox
+              Illustrative layout with sample data
             </figcaption>
           </figure>
         </Reveal>

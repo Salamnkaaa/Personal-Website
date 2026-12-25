@@ -376,7 +376,6 @@ function ToolTile({
         <div
           className="flex h-full flex-col items-center gap-3.5 rounded-sm border border-border/90 bg-card px-4 py-7 text-center shadow-[0_1px_0_0_rgba(255,255,255,0.035)] transition-[transform,box-shadow,border-color] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:-translate-y-1 hover:scale-[1.03] hover:border-muted/45 hover:shadow-[0_20px_50px_-18px_rgba(0,0,0,0.65)] motion-reduce:transition-none motion-reduce:hover:scale-100 motion-reduce:hover:translate-y-0"
           aria-label={`${name}. ${tooltip}`}
-          title={tooltip}
         >
           <span className="flex h-[52px] w-[52px] items-center justify-center rounded-sm border border-border/80 bg-card-elevated text-foreground/88 transition-[color,background-color,border-color] duration-300 group-hover:border-muted/35 group-hover:text-foreground">
             <Icon className="h-[26px] w-[26px]" />
@@ -389,7 +388,7 @@ function ToolTile({
         <div
           role="tooltip"
           aria-hidden="true"
-          className="pointer-events-none absolute left-1/2 z-20 w-[min(18rem,calc(100vw-2rem))] -translate-x-1/2 rounded-sm border border-border bg-card-elevated px-3.5 py-2.5 text-left text-[12px] leading-snug text-muted opacity-0 shadow-[0_12px_40px_-8px_rgba(0,0,0,0.55)] transition-[opacity,transform] duration-200 ease-out invisible group-hover:visible group-hover:opacity-100 max-md:top-[calc(100%+10px)] max-md:group-hover:translate-y-0.5 md:bottom-[calc(100%+12px)] md:group-hover:-translate-y-0.5 motion-reduce:transition-none"
+          className="pointer-events-none absolute left-1/2 z-20 hidden md:block w-[min(18rem,calc(100vw-2rem))] -translate-x-1/2 rounded-sm border border-border bg-card-elevated px-3.5 py-2.5 text-left text-[12px] leading-snug text-muted opacity-0 shadow-[0_12px_40px_-8px_rgba(0,0,0,0.55)] transition-[opacity,transform] duration-200 ease-out invisible group-hover:visible group-hover:opacity-100 max-md:top-[calc(100%+10px)] max-md:group-hover:translate-y-0.5 md:bottom-[calc(100%+12px)] md:group-hover:-translate-y-0.5 motion-reduce:transition-none"
         >
           <span className="text-foreground/90">{tooltip}</span>
         </div>
@@ -402,7 +401,7 @@ export function ToolsStackSection() {
   return (
     <section
       id="tools-stack"
-      className="mb-28 font-[var(--font-inter)] md:mb-36"
+      className="mb-28 md:mb-36"
       aria-labelledby="tools-stack-heading"
     >
       <Reveal>

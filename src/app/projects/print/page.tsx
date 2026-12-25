@@ -4,6 +4,7 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Projects Portfolio — Print Version",
   description: "Print-optimized project portfolio for PDF export.",
+  robots: { index: false, follow: false },
 };
 
 type ProjectDoc = {
@@ -38,9 +39,7 @@ const projects: ProjectDoc[] = [
       { value: "↑", label: "Peak-hour performance improved" },
     ],
     screenshots: [
-      { src: "/images/project1/Step-01.png", alt: "Talqa operations process step 1" },
-      { src: "/images/project1/Step-04.png", alt: "Talqa operations process step 4" },
-      { src: "/images/project1/Step-07.png", alt: "Talqa operations process step 7" },
+      { src: "/images/talqa/riyadh-zones.webp", alt: "Riyadh delivery zone design" },
     ],
   },
   {
@@ -63,9 +62,9 @@ const projects: ProjectDoc[] = [
       { value: "+60%", label: "Organic growth (pre-paid marketing)" },
     ],
     screenshots: [
-      { src: "/images/grow-together/channel-01.png", alt: "Grow Together social campaign creative 1" },
-      { src: "/images/grow-together/channel-02.png", alt: "Grow Together social campaign creative 2" },
-      { src: "/images/grow-together/channel-04.png", alt: "Grow Together in-store branding visual" },
+      { src: "/images/grow-together/channel-01.webp", alt: "Grow Together social campaign creative 1" },
+      { src: "/images/grow-together/channel-02.webp", alt: "Grow Together social campaign creative 2" },
+      { src: "/images/grow-together/channel-04.webp", alt: "Grow Together in-store branding visual" },
     ],
   },
   {
@@ -88,8 +87,6 @@ const projects: ProjectDoc[] = [
       { value: "↑", label: "Efficiency and scalability improved" },
     ],
     screenshots: [
-      { src: "/images/live-chat/hero-dashboard.png", alt: "Live chat in-house dashboard" },
-      { src: "/images/nashmi-cx/snippets/launch-fast-operate-smart.png", alt: "Performance-oriented operations snippet" },
     ],
   },
   {
@@ -112,9 +109,9 @@ const projects: ProjectDoc[] = [
       { value: "7", label: "Partnerships in first month" },
     ],
     screenshots: [
-      { src: "/images/nashmi-cx/slides/page-1.png", alt: "Nashmi cover visual" },
-      { src: "/images/nashmi-cx/slides/page-7.png", alt: "Nashmi services visual" },
-      { src: "/images/nashmi-cx/slides/page-8.png", alt: "Nashmi process visual" },
+      { src: "/images/nashmi-cx/cover.webp", alt: "Nashmi cover visual" },
+      { src: "/images/nashmi-cx/services.webp", alt: "Nashmi services visual" },
+      { src: "/images/nashmi-cx/process.webp", alt: "Nashmi process visual" },
     ],
   },
   {
@@ -132,14 +129,14 @@ const projects: ProjectDoc[] = [
       "Connected user demand and operator controls in one execution loop.",
     ],
     impact: [
-      { value: "0→1", label: "MVP launched end-to-end" },
+      { value: "0→1", label: "MVP built end-to-end" },
       { value: "Lean ops", label: "Lower operational weight" },
       { value: "↑", label: "Visibility into execution and unit economics" },
     ],
     screenshots: [
-      { src: "/images/bike-mvp/Bike-01.png", alt: "Bike MVP user app home screen" },
-      { src: "/images/bike-mvp/Bike-03.png", alt: "Bike MVP date and slot selection" },
-      { src: "/images/bike-mvp/Dashboard-01.png", alt: "Bike MVP admin analytics dashboard" },
+      { src: "/images/bike-mvp/app-services.webp", alt: "Bike MVP service selection" },
+      { src: "/images/bike-mvp/app-schedule.webp", alt: "Bike MVP date and slot selection" },
+      { src: "/images/bike-mvp/admin-availability.webp", alt: "Bike MVP admin availability" },
     ],
   },
 ];
@@ -152,7 +149,7 @@ export default function PrintProjectsPage() {
           <p className="doc-kicker">Portfolio — Print Version</p>
           <h1>Projects Case Studies</h1>
           <p className="doc-subtitle">
-            Clean export format prepared for client submissions (Upwork / Mostaql).
+            Abdelsalam Muhammed, Deputy COO at Mismar. abdelsalam.info
           </p>
         </header>
 
@@ -200,22 +197,24 @@ export default function PrintProjectsPage() {
               </div>
             </section>
 
-            <section className="section-block">
-              <h3>Screenshots</h3>
-              <div className="image-grid">
-                {project.screenshots.slice(0, 3).map((image) => (
-                  <figure key={image.src} className="image-card">
-                    <Image
-                      src={image.src}
-                      alt={image.alt}
-                      width={1400}
-                      height={900}
-                      className="doc-image"
-                    />
-                  </figure>
-                ))}
-              </div>
-            </section>
+            {project.screenshots.length > 0 ? (
+              <section className="section-block">
+                <h3>Screenshots</h3>
+                <div className="image-grid">
+                  {project.screenshots.slice(0, 3).map((image) => (
+                    <figure key={image.src} className="image-card">
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        width={1400}
+                        height={900}
+                        className="doc-image"
+                      />
+                    </figure>
+                  ))}
+                </div>
+              </section>
+            ) : null}
           </article>
         ))}
       </main>
@@ -226,7 +225,7 @@ export default function PrintProjectsPage() {
           background: #fff;
           color: #111;
           padding: 32px;
-          font-family: var(--font-inter), var(--font-dm-sans), Arial, sans-serif;
+          font-family: var(--font-dm-sans), Arial, sans-serif;
           line-height: 1.5;
         }
 

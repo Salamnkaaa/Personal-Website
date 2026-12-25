@@ -112,27 +112,6 @@ function QuoteBlock({ quote }: { quote: string }) {
   );
 }
 
-function ProfileSnippetImage({
-  src,
-  alt,
-  caption,
-}: {
-  src: string;
-  alt: string;
-  caption: string;
-}) {
-  return (
-    <figure className="overflow-hidden rounded-sm border border-border bg-card shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-      <div className="relative">
-        <Image src={src} alt={alt} width={1200} height={280} className="h-auto w-full" />
-      </div>
-      <figcaption className="border-t border-border px-4 py-2 text-[11px] uppercase tracking-[0.16em] text-muted">
-        {caption}
-      </figcaption>
-    </figure>
-  );
-}
-
 function VisualSnippet({
   src,
   alt,
@@ -162,7 +141,7 @@ function VisualSnippet({
 
 export function NashmiCxCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 font-[var(--font-inter)] md:px-8 md:pt-36">
+    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
       <section className="border-b border-border pb-14 md:pb-18">
         <Reveal>
           <Link
@@ -194,7 +173,7 @@ export function NashmiCxCaseStudy() {
         </Reveal>
         <Reveal delayMs={150} className="mt-8">
           <VisualSnippet
-            src="/images/nashmi-cx/slides/page-1.png"
+            src="/images/nashmi-cx/cover.webp"
             alt="Nashmi profile cover visual"
             caption="Cover visual from company profile"
             className="aspect-[16/8]"
@@ -217,26 +196,6 @@ export function NashmiCxCaseStudy() {
               </div>
             </Reveal>
           ))}
-        </div>
-        <div className="mt-8 grid gap-5 md:grid-cols-2">
-          <Reveal>
-            <VisualSnippet
-              src="/images/nashmi-cx/slides/page-3.png"
-              alt="About us highlight from profile"
-              caption="Origin story highlight"
-              className="aspect-[16/8]"
-              imageClassName="object-top"
-            />
-          </Reveal>
-          <Reveal delayMs={60}>
-            <VisualSnippet
-              src="/images/nashmi-cx/slides/page-4.png"
-              alt="Operational support and performance tracking from profile"
-              caption="Operational model highlight"
-              className="aspect-[16/8]"
-              imageClassName="object-top"
-            />
-          </Reveal>
         </div>
       </section>
 
@@ -264,7 +223,7 @@ export function NashmiCxCaseStudy() {
         </Reveal>
         <Reveal delayMs={190} className="mt-6">
           <VisualSnippet
-            src="/images/nashmi-cx/slides/page-7.png"
+            src="/images/nashmi-cx/services.webp"
             alt="Services section from company profile"
             caption="Services snapshot from company profile"
             className="aspect-[16/9]"
@@ -292,13 +251,6 @@ export function NashmiCxCaseStudy() {
           <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#b5a8ff]">
             Built for Scale. Trained for Impact.
           </p>
-        </Reveal>
-        <Reveal delayMs={135} className="mt-5 max-w-2xl">
-          <ProfileSnippetImage
-            src="/images/nashmi-cx/snippets/built-scale-impact.png"
-            alt="Snippet showing Built for Scale Trained for Impact statement"
-            caption="Brand promise from company profile"
-          />
         </Reveal>
       </section>
 
@@ -345,7 +297,7 @@ export function NashmiCxCaseStudy() {
         </Reveal>
         <Reveal delayMs={190} className="mt-6">
           <VisualSnippet
-            src="/images/nashmi-cx/slides/page-8.png"
+            src="/images/nashmi-cx/process.webp"
             alt="How we work process section from profile"
             caption="Launch process visual (workshop to go-live)"
             className="aspect-[16/9]"
@@ -375,8 +327,8 @@ export function NashmiCxCaseStudy() {
           </Reveal>
           <Reveal delayMs={120}>
             <div className="rounded-sm border border-border bg-card p-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-              <p className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">Scalable Unit</p>
-              <p className="mt-2 text-sm text-muted">Created a repeatable business arm from zero</p>
+              <p className="text-3xl font-medium tracking-tight text-foreground md:text-4xl">7</p>
+              <p className="mt-2 text-sm text-muted">Partnerships signed in the first month</p>
             </div>
           </Reveal>
         </div>
@@ -389,19 +341,6 @@ export function NashmiCxCaseStudy() {
             I founded and led Nashmi CX end-to-end, from identifying the opportunity to building
             partnerships, structuring teams, and driving execution.
           </blockquote>
-          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-muted md:text-base">
-            Supporting profile excerpts: We launch fast, operate smart, and Built for Scale. Trained for
-            Impact.
-          </p>
-          <div className="mt-6 max-w-3xl">
-            <VisualSnippet
-              src="/images/nashmi-cx/slides/page-6.png"
-              alt="Promise visual from profile about response and issue ownership"
-              caption="Brand promise visual"
-              className="aspect-[16/9]"
-              imageClassName="object-center"
-            />
-          </div>
         </Reveal>
       </section>
     </main>

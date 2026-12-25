@@ -87,10 +87,10 @@ const retentionSteps = [
 ] as const;
 
 const channelImages = [
-  { src: "/images/grow-together/channel-01.png", alt: "Social campaign creative — Shawermagy" },
-  { src: "/images/grow-together/channel-02.png", alt: "Social campaign creative — Chicket" },
-  { src: "/images/grow-together/channel-03.png", alt: "Social campaign creative — Makbusah" },
-  { src: "/images/grow-together/channel-04.png", alt: "In-store branding — kebab offer" },
+  { src: "/images/grow-together/channel-01.webp", alt: "Social campaign creative — Shawermagy" },
+  { src: "/images/grow-together/channel-02.webp", alt: "Social campaign creative — Chicket" },
+  { src: "/images/grow-together/channel-03.webp", alt: "Social campaign creative — Makbusah" },
+  { src: "/images/grow-together/channel-04.webp", alt: "In-store branding — kebab offer" },
 ] as const;
 
 const metrics = [
@@ -102,7 +102,7 @@ const metrics = [
 
 export function GrowTogetherCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-24 md:px-8 md:pt-32">
+    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
       {/* Hero */}
       <section className="border-b border-border pb-16 md:pb-20">
         <Reveal>

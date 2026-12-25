@@ -147,7 +147,7 @@ const metrics = [
 
 export function B2BExpressDeliveryCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 font-[var(--font-inter)] md:px-8 md:pt-36">
+    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
       <section className="border-b border-border pb-14 md:pb-18">
         <Reveal>
           <Link
@@ -300,12 +300,12 @@ export function B2BExpressDeliveryCaseStudy() {
         </Reveal>
         <Reveal>
           <figure className="overflow-hidden rounded-sm border border-border bg-card shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
-            <div className="relative mx-auto aspect-[3/5] w-full max-w-sm overflow-hidden bg-background">
+            <div className="relative mx-auto aspect-[884/1210] w-full max-w-sm overflow-hidden bg-background">
               <Image
-                src="/images/b2b-express/hero.png"
+                src="/images/b2b-express/request-form.webp"
                 alt="B2B Express Delivery request creation screen"
                 fill
-                className="object-cover object-[center_22%]"
+                className="object-cover"
                 sizes="(min-width: 768px) 360px, 90vw"
               />
             </div>

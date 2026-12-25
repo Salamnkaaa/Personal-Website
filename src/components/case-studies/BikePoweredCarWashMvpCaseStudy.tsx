@@ -129,15 +129,14 @@ const learnings = [
 ] as const;
 
 const appScreens = [
-  { src: "/images/bike-mvp/Bike-01.png", alt: "Home and booking CTA screen" },
-  { src: "/images/bike-mvp/Bike-02.png", alt: "Choose service screen with pricing" },
-  { src: "/images/bike-mvp/Bike-03.png", alt: "Date and time slot selection screen" },
-  { src: "/images/bike-mvp/Bike-04.png", alt: "Location and zone selection screen" },
+  { src: "/images/bike-mvp/app-services.webp", alt: "Service selection screen with prices" },
+  { src: "/images/bike-mvp/app-schedule.webp", alt: "Date and time slot selection screen" },
+  { src: "/images/bike-mvp/app-location.webp", alt: "Zone and address selection screen, saved addresses hidden" },
+  { src: "/images/bike-mvp/app-confirmation.webp", alt: "Booking confirmation screen" },
 ] as const;
 
 const dashboardScreens = [
-  { src: "/images/bike-mvp/Dashboard-01.png", alt: "Analytics overview dashboard" },
-  { src: "/images/bike-mvp/Dashboard-02.png", alt: "Bookings management dashboard table" },
+  { src: "/images/bike-mvp/admin-availability.webp", alt: "Admin availability screen with weekly time slots per zone" },
 ] as const;
 
 function GalleryCard({
@@ -159,8 +158,8 @@ function GalleryCard({
         <Image
           src={src}
           alt={alt}
-          width={1280}
-          height={720}
+          width={label === "App" ? 900 : 1114}
+          height={label === "App" ? 1948 : 1278}
           className="h-auto w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           sizes="(min-width: 1024px) 50vw, 100vw"
         />
@@ -175,7 +174,7 @@ function GalleryCard({
 
 export function BikePoweredCarWashMvpCaseStudy() {
   return (
-    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 font-[var(--font-inter)] md:px-8 md:pt-36">
+    <main className="mx-auto max-w-6xl px-6 pb-28 pt-28 md:px-8 md:pt-36">
       <section className="border-b border-border pb-14 md:pb-18">
         <Reveal>
           <Link
@@ -324,7 +323,7 @@ export function BikePoweredCarWashMvpCaseStudy() {
           </div>
           <div className="rounded-sm border border-border bg-card-elevated px-7 py-8">
             <p className="max-w-3xl text-lg leading-relaxed text-foreground/95 md:text-xl">
-              The MVP validated a practical path to <span className="font-semibold text-accent">on-demand</span>{" "}
+              The MVP demonstrated a practical path to <span className="font-semibold text-accent">on-demand</span>{" "}
               service with lower operational weight, stronger execution visibility, and a scalable direction
               for healthier <span className="font-semibold text-accent">unit economics</span>.
             </p>

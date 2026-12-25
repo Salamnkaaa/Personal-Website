@@ -1,3 +1,4 @@
+import { ExperienceSection } from "@/components/ExperienceSection";
 import { IntroSection } from "@/components/IntroSection";
 import { ContactSection } from "@/components/ContactSection";
 import { ProjectCard } from "@/components/ProjectCard";
@@ -37,7 +38,7 @@ const projects = [
   {
     title: "Delivery Operations System (Talqa)",
     description:
-      "Transforming driver behavior from freelance chaos into a structured shift-based system that improved fulfillment dramatically.",
+      "Transforming driver behavior from freelance chaos into a structured shift-based system that raised fulfillment to 99%.",
     href: "/projects/talqa-operations",
   },
   {
@@ -49,7 +50,7 @@ const projects = [
   {
     title: "In-House Live Chat System",
     description:
-      "Replacing Intercom with a scalable internal solution — routing, agent dashboard, and ~1M SAR cost elimination.",
+      "Replacing Intercom with a scalable internal solution — routing, agent dashboard, and ~1M SAR monthly cost eliminated.",
     href: "/projects/live-chat-system",
   },
   {
@@ -87,22 +88,25 @@ export default function Home() {
         <IntroSection />
 
         {/* About */}
-        <section id="about" className="mb-28 md:mb-36">
+        <section id="about" className="mb-28 scroll-mt-24 md:mb-36">
           <Reveal>
             <h2 className="mb-8 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
               About
             </h2>
             <div className="max-w-2xl space-y-6 text-lg leading-relaxed text-muted md:text-xl md:leading-[1.65]">
               <p>
-                I’ve worked across operations, logistics, and business growth — building teams, systems,
-                and strategies that scale.
+                I&apos;m a Computer Science graduate who went into operations, and I still use both: I
+                build teams, processes, and the internal tools they run on.
               </p>
               <p className="text-foreground/90">
-                My focus is always the same: clarity, execution, and real results.
+                Friends call me Salamnka (long story). Outside work I do photography and coordinate
+                events, which taught me a lot about detail and delivering under pressure.
               </p>
             </div>
           </Reveal>
         </section>
+
+        <ExperienceSection />
 
         {/* What I Build */}
         <section id="what-i-build" className="mb-28 md:mb-36">
@@ -128,7 +132,7 @@ export default function Home() {
         </section>
 
         {/* Selected work */}
-        <section id="selected-work" className="mb-28 md:mb-36">
+        <section id="selected-work" className="mb-28 scroll-mt-24 md:mb-36">
           <Reveal>
             <h2 className="mb-14 text-[13px] font-medium uppercase tracking-[0.22em] text-muted">
               Selected Work

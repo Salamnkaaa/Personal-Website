@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
+import { SiteHeader } from "@/components/SiteHeader";
 import { GrowTogetherCaseStudy } from "@/components/case-studies/GrowTogetherCaseStudy";
 
 export const metadata: Metadata = {
-  title: "Grow Together (Nangah Sawa) — Case Study",
+  title: "Grow Together (Nangah Sawa)",
   description:
     "End-to-end growth execution: marketplace incentives, retention, and scalable order volume growth.",
 };
 
 export default function GrowTogetherPage() {
-  return <GrowTogetherCaseStudy />;
+  return (
+    <>
+      <SiteHeader />
+      <GrowTogetherCaseStudy />
+    </>
+  );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SiteHeader } from "@/components/SiteHeader";
 import { B2BExpressDeliveryCaseStudy } from "@/components/case-studies/B2BExpressDeliveryCaseStudy";
 
 export const metadata: Metadata = {
@@ -8,5 +9,10 @@ export const metadata: Metadata = {
 };
 
 export default function B2BExpressDeliveryPage() {
-  return <B2BExpressDeliveryCaseStudy />;
+  return (
+    <>
+      <SiteHeader />
+      <B2BExpressDeliveryCaseStudy />
+    </>
+  );
 }
