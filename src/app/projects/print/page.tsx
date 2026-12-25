@@ -44,7 +44,7 @@ const projects: ProjectDoc[] = [
   },
   {
     title: "Grow Together (Nangah Sawa)",
-    subtitle: "Executed a full growth system that scaled orders from 200 to 2,000/day.",
+    subtitle: "Executed a full growth system that raised daily B2C orders by 500%.",
     overview:
       "Led a multi-channel growth initiative combining marketplace incentives, retention sequencing, telesales, field sales, and partner onboarding.",
     problem:
@@ -57,8 +57,7 @@ const projects: ProjectDoc[] = [
       "Designed the retention sequence and performance tracking rhythm.",
     ],
     impact: [
-      { value: "10×", label: "Order growth" },
-      { value: "200→2,000", label: "Orders/day scaled" },
+      { value: "+500%", label: "Daily B2C orders" },
       { value: "+60%", label: "Organic growth (pre-paid marketing)" },
     ],
     screenshots: [

@@ -94,8 +94,7 @@ const channelImages = [
 ] as const;
 
 const metrics = [
-  { line1: "200 → 2,000", line2: "orders/day" },
-  { line1: "10×", line2: "growth" },
+  { line1: "+500%", line2: "daily B2C orders" },
   { line1: "+60%", line2: "organic growth (pre-paid marketing)" },
   { line1: "< 50,000 SAR", line2: "total marketing spend" },
 ] as const;
@@ -259,7 +258,7 @@ export function GrowTogetherCaseStudy() {
             Results
           </h2>
         </Reveal>
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-8 sm:grid-cols-3">
           {metrics.map((m, i) => (
             <Reveal key={m.line2} delayMs={i * 50}>
               <div className="rounded-xl border border-border bg-card px-6 py-8 shadow-[0_1px_0_0_rgba(255,255,255,0.04)]">
